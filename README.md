@@ -2,7 +2,7 @@
 ## MY PROFILIO 
 ## ABOUT ME
 - My name is SRENG SEREI RATANAK
--🔭 I’m currently a student at CADT.
+- 🔭 I’m currently a student at CADT.
 - 🌱 I’m currently learning computer science (Data science and Ai)
 ## Today's topic is about what i learn about
 - How to verify AI output 
