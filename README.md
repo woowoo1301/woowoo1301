@@ -8,11 +8,11 @@
 ### Digital Literacy & AI Foundations
 Completed coursework focused on using Artificial Intelligence effectively, safely, and ethically for research and learning:
 
-* **AI Fundamentals:** Gained a clear understanding of how AI tools work, including their capabilities and limitations.
-* **Prompt Engineering:** Learned how to write clear and specific prompts to get accurate, useful, and relevant results from AI.
-* **Fact-Checking & Verification:** Practiced reviewing AI-generated content carefully to catch errors, verify facts, and ensure accuracy before use.
-* **Research & Digital Ethics:** Applied proper online research methods, accurate citation practices, and responsible digital habits to avoid plagiarism.
-* **AI Ethics & Governance:** Explored key guidelines around responsible AI use, including fairness, data privacy, and bias awareness.
+* **AI Fundamentals:**  : Obtain the understanding how AI works and their limitation (including machine learning deep learning and LLM)
+* **Prompt Engineering:** Understanding how to write a better prompts and understanding how it predict the next words including its accuracy.
+* **Fact-Checking & Verification:** learned and understanding how to review AI-generated content carefully in order to spot errors, fact checking before use as reference.
+* **Research & Digital Ethics:** used a appropriate  online-research methods, make your citation looks great and accurate, and responsible for your own work and  to avoid plagiarism.
+* **AI Ethics & Governance:** seek key concept around responsible for using AI , including fairness, data privacy, and bias awareness.
 * **AI Tools for Productivity:** Used various AI tools to support learning, organize information, and speed up the research process.
 ## Tool I used
 - CLAUDE: to correct my code and guide me on coding skills
